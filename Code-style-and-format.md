@@ -16,6 +16,7 @@ Try to keep lines under 80 characters long, unless it reduces readabilty.
 
 Give meaningful names to everything; the purpose of method/variable/etc should be clear from the name.
 
+- File names all lowercase and `-` as the word separator if needed, for example `filename.js` and `longer-filename.js`
 - Class names in `UpperCamelCase`
 - Method names in `lowerCamelCase`
 - Constant variable names in `CONSTANT_CASE`

@@ -12,6 +12,8 @@ MONGO_HOST=invekotin-mongodb
 MONGO_INITDB_ROOT_USERNAME=root
 MONGO_INITDB_ROOT_PASSWORD=password
 MONGO_INITDB_DATABASE=invekotin-db
+SESSION_SECRET=wNq1533AQRW9PDdn4CXh4zHsxJ00ZQGb
+SESSION_SECURE_COOKIES=0
 ```
 
 *Note: These values are not safe to be used in production*
